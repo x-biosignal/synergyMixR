@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "synergyMixR: Mixture-Based Muscle Synergy Analysis"
+type: software
+authors:
+  - family-names: Matsui
+    given-names: Yusuke
+    email: mail.to.matsui@gmail.com
+version: 1.0.2
+license: GPL-3.0
+repository-code: "https://github.com/x-biosignal/synergyMixR"
+url: "https://x-biosignal.github.io/synergyMixR/"
+preferred-citation:
+  type: article
+  title: "Mixture-Based Muscle Synergy Analysis"
+  authors:
+    - family-names: Matsui
+      given-names: Yusuke
+  year: 2026
+  url: "https://ssrn.com/abstract=6798399"

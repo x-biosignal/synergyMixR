@@ -1,0 +1,54 @@
+Package: synergyMixR
+Type: Package
+Title: Mixture-Based Muscle Synergy Analysis
+Version: 1.0.2
+Authors@R: c(
+    person("Yusuke", "Matsui",
+           email = "mail.to.matsui@gmail.com",
+           role = c("aut", "cre"))
+    )
+Description: Provides tools for analyzing muscle synergy using various
+    statistical methods including MPCA and MFA. Enables researchers to identify
+    distinct subgroups within populations that exhibit different muscle synergy
+    patterns, rather than forcing all subjects into a single global model.
+License: GPL-3 + file LICENSE
+URL: https://github.com/x-biosignal/synergyMixR, https://x-biosignal.r-universe.dev/synergyMixR, https://x-biosignal.github.io/synergyMixR
+BugReports: https://github.com/x-biosignal/synergyMixR/issues
+Encoding: UTF-8
+SystemRequirements: GNU make
+Depends: R (>= 4.1.0)
+RoxygenNote: 7.3.3
+Imports:
+    stats,
+    utils,
+    Rcpp,
+    mvtnorm,
+    parallel,
+    magrittr,
+    signal,
+    tidyselect,
+    ggplot2
+LinkingTo: Rcpp, RcppArmadillo
+Suggests:
+    dplyr,
+    tidyr,
+    reshape2,
+    mclust,
+    ggrepel,
+    stringr,
+    clue,
+    rlang,
+    knitr,
+    rmarkdown,
+    psych,
+    viridis,
+    patchwork,
+    uwot,
+    pbapply,
+    testthat,
+    future,
+    future.apply,
+    future.batchtools,
+    progressr,
+    purrr,
+    umap
